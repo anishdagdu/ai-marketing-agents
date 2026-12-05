@@ -13,6 +13,7 @@ Five sets of Claude Code agents for marketing teams, in one repo: **paid ads**, 
 | [Klaviyo 1PD Agents](klaviyo-1pd-agents/) | High-converting email and SMS from first-party data: data audit, segments, revenue flows, campaigns and a weekly performance loop | 5 agents + 1 workflow |
 | [Shopify Agents](shopify-agents/) | An AI team for the whole Shopify store: setup, debugging, catalog, inventory, conversion, organic and paid traffic, email, tracking, profit, support and retention | 15 agents + 1 workflow |
 | [Carry1st Agents](carry1st-agents/) | One growth engine for an African games commerce company: growth command, measurement, intelligence, creative, Google, Meta and TikTok ads, lifecycle, shop conversion, discovery, creators and B2B. Independent project, not affiliated with Carry1st | 139 agents in 12 teams + 1 workflow |
+| [Fact Check Agents](fact-check-agents/) | Zero-tolerance data checking for any task: an orchestrator logs every claim, a fact-checker verifies each one against its source, and a blind cross-checker re-verifies independently before anything is released | 3 agents + 1 workflow |
 
 ## AI Paid Traffic
 
@@ -41,6 +42,11 @@ Weekly read-only GTM audit: 30+ checks, P0–P3 severity, health score per conta
 
 Website + competitor sentiment → content calendar (you approve) → schedule in Postiz.
 [Read more and install →](content-agents/)
+
+## Fact Check Agents
+
+Type `/fact-check`. Task → claims ledger → fact-check + blind cross-check in parallel → reconcile (fix and re-check both) → orchestrator spot-check → release with a verification summary.
+[Read more and install →](fact-check-agents/)
 
 ## Klaviyo 1PD Agents
 
