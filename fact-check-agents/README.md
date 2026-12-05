@@ -26,12 +26,24 @@ Three agents that make sure every number, name, date and source in a piece of wo
 
 > Two independent checks make errors very unlikely, but no process can make them impossible: if a source itself is wrong, both checkers can agree on it. That is why the summary lists single-source claims.
 
-## Install
+## Use in the Claude app (chat and Projects, such as a Carry1st Project)
+Skills installed for Claude Code don't show up in the Claude app. Upload the skill once:
+1. In Claude, open **Settings → Capabilities**.
+2. In the Skills section, click **Upload skill** and choose `upload-to-claude/fact-check.zip`.
+3. Turn it on. It's then available in every chat and Project, including Carry1st.
+4. In the Project, type `/fact-check` or say "fact check this", and attach the report or data.
+
+In the app there are no subagents, so the skill runs the fact check and the cross-check as two separate passes in the same chat. Pass B starts again from the claims and finds its own sources, but it isn't fully blind. For full independence, use Claude Code. Keep web search on so every source can be opened.
+
+Menu names can change between app versions. If you can't find them, search Claude's help centre for "skills".
+
+## Install in Claude Code
 ```bash
 bash fact-check-agents/install.sh
 ```
+Skills and agents load when a session starts, so open a **new** session after installing.
 
-## Use
+## Use in Claude Code
 In a new Claude Code session, type **`/fact-check`** followed by the task or the file to check, or just say **"fact check this"** or **"double check all the numbers"**. The `/fact-check` skill makes the main session act as the orchestrator and launch both checkers in parallel.
 
 To run the orchestrator as the session's main agent:
