@@ -1,11 +1,12 @@
 # AI Marketing Agents
 
-22 sets of Claude Code agents for marketing teams, in one repo. Each set covers one channel or job, comes with an install script and a workflow GIF, and can run on its own or hand work to the others.
+23 sets of Claude Code agents for marketing teams, in one repo. Each set covers one channel or job, comes with an install script and a workflow GIF, and can run on its own or hand work to the others.
 
 - **Paid media:** Meta, Google and TikTok (AI Paid Traffic), LinkedIn Ads, Amazon Ads, Apple Ads, Microsoft Ads (Bing, Copilot and the Audience Network), and programmatic buying on CM360, DV360 and The Trade Desk
 - **Search and content:** SEO, AEO and GEO (AI Search Everywhere), researched SEO articles, social content calendars, AI UGC video ads, and Finnish-language ads and content
 - **Tracking and analytics:** GTM tag health, website speed and site audits, behaviour analytics with Microsoft Clarity and Hotjar, and mobile app measurement with AppsFlyer, Adjust and other MMPs
 - **CRM, email and commerce:** Klaviyo email/SMS from first-party data, CRM with responsible-gaming guardrails, HubSpot, whole-store Shopify, and prospecting and buying signals with Clay, Common Room and Apollo
+- **Quality control:** Fact Check triple-checks the numbers, sources and data in anything the other teams produce
 
 > **AI recommends. You approve.** None of these agents launch campaigns, change budgets, edit pages, publish GTM changes, send emails or publish articles. The content agents schedule posts only after you approve, the Klaviyo agents save flows and campaigns as drafts, the article agents save posts to your CMS as drafts, and the UGC agents never click Generate on Higgsfield without your OK. They write plans and reports; a human signs off on every change.
 
@@ -33,6 +34,7 @@
 | [AvantStay Agents](avantstay-agents/) | A performance marketing team for a vacation rental company: measurement, guest demand, members, homeowners, buyers, hotels, corporate and creative ops. Independent project, not affiliated with AvantStay | 76 agents in 8 teams + 1 workflow |
 | [Carry1st Agents](carry1st-agents/) | One growth engine for an African games commerce company: growth command, measurement, intelligence, creative, Google, Meta and TikTok ads, lifecycle, shop conversion, discovery, creators and B2B. Independent project, not affiliated with Carry1st | 139 agents in 12 teams + 1 workflow |
 | [Article Agents](article-agents/) | Researched, fact-checked, SEO-ready articles: topic and brief, cited research, outline you approve, draft in your voice, an editor gate that sends weak drafts back, then meta, schema and a CMS draft in HubSpot or Wix | 6 agents + 1 workflow |
+| [Fact Check Agents](fact-check-agents/) | Triple-checks any research, report or dataset: every claim is logged, then three checkers run in parallel (trace the source, find it again blind, try to prove it wrong), and an orchestrator releases a claim as fact only when all three agree | 4 agents + 1 skill |
 
 ## AI Paid Traffic
 
@@ -187,6 +189,11 @@ Data in → Growth Command and Measurement first → intelligence and creative �
 
 Topic → brief → cited research → outline you approve → draft → editor gate (under 80 goes back to the writer) → SEO and a CMS draft you publish.
 [Read more and install →](article-agents/)
+
+## Fact Check Agents
+
+Type `/fact-check`. Task → claims ledger → three parallel checks (trace, find again, disprove) → reconcile at 3 of 3 → orchestrator spot-check → release with a verification summary.
+[Read more and install →](fact-check-agents/)
 
 ## Orchestrator + JEV
 
